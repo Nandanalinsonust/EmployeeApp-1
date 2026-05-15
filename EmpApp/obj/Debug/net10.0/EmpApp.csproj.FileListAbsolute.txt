@@ -1,0 +1,14 @@
+C:\Demos\Dotnet\EmpApp\EmpApp\bin\Debug\net10.0\EmpApp.exe
+C:\Demos\Dotnet\EmpApp\EmpApp\bin\Debug\net10.0\EmpApp.deps.json
+C:\Demos\Dotnet\EmpApp\EmpApp\bin\Debug\net10.0\EmpApp.runtimeconfig.json
+C:\Demos\Dotnet\EmpApp\EmpApp\bin\Debug\net10.0\EmpApp.dll
+C:\Demos\Dotnet\EmpApp\EmpApp\bin\Debug\net10.0\EmpApp.pdb
+C:\Demos\Dotnet\EmpApp\EmpApp\obj\Debug\net10.0\EmpApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Demos\Dotnet\EmpApp\EmpApp\obj\Debug\net10.0\EmpApp.AssemblyInfoInputs.cache
+C:\Demos\Dotnet\EmpApp\EmpApp\obj\Debug\net10.0\EmpApp.AssemblyInfo.cs
+C:\Demos\Dotnet\EmpApp\EmpApp\obj\Debug\net10.0\EmpApp.csproj.CoreCompileInputs.cache
+C:\Demos\Dotnet\EmpApp\EmpApp\obj\Debug\net10.0\EmpApp.dll
+C:\Demos\Dotnet\EmpApp\EmpApp\obj\Debug\net10.0\refint\EmpApp.dll
+C:\Demos\Dotnet\EmpApp\EmpApp\obj\Debug\net10.0\EmpApp.pdb
+C:\Demos\Dotnet\EmpApp\EmpApp\obj\Debug\net10.0\EmpApp.genruntimeconfig.cache
+C:\Demos\Dotnet\EmpApp\EmpApp\obj\Debug\net10.0\ref\EmpApp.dll
