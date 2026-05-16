@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EmpApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+404b1a47c2217640aa33558e20e8641be845dfc7")]
 [assembly: System.Reflection.AssemblyProductAttribute("EmpApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EmpApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

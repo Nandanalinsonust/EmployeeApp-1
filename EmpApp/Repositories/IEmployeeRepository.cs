@@ -10,7 +10,7 @@ namespace EmpApp.Repositories
         List<Employee> GetAll();
         Employee GetById(int id);
         string AddEmployee(Employee employee);
-        string UpdateEmployee(int id,Employee employee);
+        string UpdateEmployee(int id, Employee employee);
         string DeleteEmployee(int id);
 
     }

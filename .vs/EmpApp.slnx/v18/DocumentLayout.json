@@ -1,38 +1,38 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Demos\\Dotnet\\EmpApp\\",
+  "WorkspaceRootPath": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|c:\\demos\\dotnet\\empapp\\empapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|c:\\users\\310053\\source\\repos\\dotnet-may-26\\empapp\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|c:\\demos\\dotnet\\empapp\\empapp\\database\\employeedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\database\\employeedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|c:\\users\\310053\\source\\repos\\dotnet-may-26\\empapp\\database\\employeedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\database\\employeedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|c:\\demos\\dotnet\\empapp\\empapp\\repositories\\impl\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\repositories\\impl\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|c:\\users\\310053\\source\\repos\\dotnet-may-26\\empapp\\service\\impl\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\service\\impl\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|c:\\demos\\dotnet\\empapp\\empapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|c:\\users\\310053\\source\\repos\\dotnet-may-26\\empapp\\repositories\\impl\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\repositories\\impl\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|c:\\demos\\dotnet\\empapp\\empapp\\service\\impl\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\service\\impl\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|c:\\users\\310053\\source\\repos\\dotnet-may-26\\empapp\\service\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\service\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|c:\\demos\\dotnet\\empapp\\empapp\\service\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\service\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|c:\\users\\310053\\source\\repos\\dotnet-may-26\\empapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|c:\\demos\\dotnet\\empapp\\empapp\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|c:\\users\\310053\\source\\repos\\dotnet-may-26\\empapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|c:\\demos\\dotnet\\empapp\\empapp\\exceptions\\employeenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F0C36E-86D1-4CAC-BEA1-5B42A0BCDAE1}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\exceptions\\employeenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|c:\\users\\310053\\source\\repos\\dotnet-may-26\\empapp\\exceptions\\employeenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7BAD269-EC72-FC2E-E06E-E847E9781A51}|EmpApp\\EmpApp.csproj|solutionrelative:empapp\\exceptions\\employeenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -45,108 +45,110 @@
           "SelectedChildIndex": 4,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "EmployeeService.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Service\\Impl\\EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Service\\Impl\\EmployeeService.cs",
               "RelativeDocumentMoniker": "EmpApp\\Service\\Impl\\EmployeeService.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Service\\Impl\\EmployeeService.cs",
-              "RelativeToolTip": "EmpApp\\Service\\Impl\\EmployeeService.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAgwCIAAAA2AAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Service\\Impl\\EmployeeService.cs*",
+              "RelativeToolTip": "EmpApp\\Service\\Impl\\EmployeeService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-15T09:50:59Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IEmployeeService.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Service\\IEmployeeService.cs",
-              "RelativeDocumentMoniker": "EmpApp\\Service\\IEmployeeService.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Service\\IEmployeeService.cs",
-              "RelativeToolTip": "EmpApp\\Service\\IEmployeeService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T09:49:53.915Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "EmployeeRepository.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Repositories\\Impl\\EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Repositories\\Impl\\EmployeeRepository.cs",
               "RelativeDocumentMoniker": "EmpApp\\Repositories\\Impl\\EmployeeRepository.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Repositories\\Impl\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Repositories\\Impl\\EmployeeRepository.cs",
               "RelativeToolTip": "EmpApp\\Repositories\\Impl\\EmployeeRepository.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAA5wDoAAABGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-15T09:24:08.515Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Service\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "EmpApp\\Service\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Service\\IEmployeeService.cs",
+              "RelativeToolTip": "EmpApp\\Service\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:49:53.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "IEmployeeRepository.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Repositories\\IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Repositories\\IEmployeeRepository.cs",
               "RelativeDocumentMoniker": "EmpApp\\Repositories\\IEmployeeRepository.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Repositories\\IEmployeeRepository.cs",
-              "RelativeToolTip": "EmpApp\\Repositories\\IEmployeeRepository.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAwA0AAAAmAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Repositories\\IEmployeeRepository.cs*",
+              "RelativeToolTip": "EmpApp\\Repositories\\IEmployeeRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-15T09:20:31.427Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Program.cs",
-              "RelativeDocumentMoniker": "EmpApp\\Program.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Program.cs",
-              "RelativeToolTip": "EmpApp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T09:11:37.839Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Models\\Employee.cs",
-              "RelativeDocumentMoniker": "EmpApp\\Models\\Employee.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Models\\Employee.cs",
-              "RelativeToolTip": "EmpApp\\Models\\Employee.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAgwAwAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T09:12:19.059Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "EmployeeDb.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Database\\EmployeeDb.cs",
+              "DocumentMoniker": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Database\\EmployeeDb.cs",
               "RelativeDocumentMoniker": "EmpApp\\Database\\EmployeeDb.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Database\\EmployeeDb.cs",
+              "ToolTip": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Database\\EmployeeDb.cs",
               "RelativeToolTip": "EmpApp\\Database\\EmployeeDb.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-15T09:14:38.2Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Program.cs",
+              "RelativeDocumentMoniker": "EmpApp\\Program.cs",
+              "ToolTip": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Program.cs",
+              "RelativeToolTip": "EmpApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:11:37.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmpApp\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Models\\Employee.cs",
+              "RelativeToolTip": "EmpApp\\Models\\Employee.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAywBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:12:19.059Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 7,
               "Title": "EmployeeNotFoundException.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Exceptions\\EmployeeNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Exceptions\\EmployeeNotFoundException.cs",
               "RelativeDocumentMoniker": "EmpApp\\Exceptions\\EmployeeNotFoundException.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\Exceptions\\EmployeeNotFoundException.cs",
+              "ToolTip": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\Exceptions\\EmployeeNotFoundException.cs",
               "RelativeToolTip": "EmpApp\\Exceptions\\EmployeeNotFoundException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T09:35:06.923Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-15T09:35:06.923Z"
             }
           ]
         }

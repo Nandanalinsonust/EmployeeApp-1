@@ -9,7 +9,12 @@ namespace EmpApp.Service.Impl
 {
     public class EmployeeService : IEmployeeService
     {
-        private IEmployeeRepository _repo=new EmployeeRepository();
+        //private IEmployeeRepository _repo = new EmployeeRepository();
+        private readonly IEmployeeRepository _repo;
+        public EmployeeService(IEmployeeRepository repo) //iemployee service repo is called , it directs to interface and it will know (parameter in prgm.cs) where to direct .and it creats an employeeservice instance
+        {
+            _repo = repo;
+        }
         public string AddEmployee(Employee employee)
         {
             return _repo.AddEmployee(employee);

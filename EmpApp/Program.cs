@@ -1,10 +1,20 @@
 ﻿
+using System.Transactions;
+using EmpApp.Repositories;
+using EmpApp.Database;
+using EmpApp.Repositories.Impl;
 using EmpApp.Exceptions;
 using EmpApp.Models;
 using EmpApp.Service;
 using EmpApp.Service.Impl;
+using Microsoft.Extensions.DependencyInjection;
 
-IEmployeeService service=new EmployeeService();
+var services = new ServiceCollection();
+services.AddSingleton<EmployeeDb>();//where we use emp_db . when the classws get declared
+services.AddScoped<IEmployeeService , EmployeeService>();
+services.AddScoped<IEmployeeRepository, EmployeeRepository>();
+var provider = services.BuildServiceProvider();
+IEmployeeService service = provider.GetRequiredService<IEmployeeService>(); //it will create an instance of employee service and inject the dependency of employee repo to employee service, so that we can use the methods of employee repo in employee service
 
 while (true)
 {

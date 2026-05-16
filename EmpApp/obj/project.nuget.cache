@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "dM08UozivOo=",
+  "dgSpecHash": "klkCos2y5KY=",
   "success": true,
-  "projectFilePath": "C:\\Demos\\Dotnet\\EmpApp\\EmpApp\\EmpApp.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\310053\\source\\repos\\Dotnet-May-26\\EmpApp\\EmpApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\310053\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.8\\microsoft.extensions.dependencyinjection.10.0.8.nupkg.sha512",
+    "C:\\Users\\310053\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.8\\microsoft.extensions.dependencyinjection.abstractions.10.0.8.nupkg.sha512"
+  ],
   "logs": []
 }
